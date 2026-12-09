@@ -1,1 +1,14 @@
-# graphic-editor-project
+# Графический редактор и проект «Антиметерная пушка»
+
+Практическая работа по дисциплине КСК ОП.06.
+
+## Описание
+- Блоки 1-3 (Задания 1-30): графический редактор на Python (Pillow, matplotlib, numpy).
+- Блок 4 (Задания 31-40): анализ метрик, корреляция, поиск аномалий, K-Means и PDF-отчёт.
+- Блок 5 (Задания 41-45): структура репозитория, ветка experiment, GitHub Actions и релиз v1.0.
+
+## Установка
+`pip install pillow matplotlib numpy pandas ipywidgets`
+
+## Использование
+Откройте `graphic_editor_project.ipynb` в Google Colab и выполните ячейки 1-45.
