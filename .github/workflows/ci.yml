@@ -1,0 +1,22 @@
+name: Python CI
+
+on:
+  push:
+    branches: [ main, experiment ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install pillow numpy pandas matplotlib
+      - name: Run checks
+        run: |
+          python -c "import PIL, numpy, pandas, matplotlib, json; nb = json.load(open('graphic_editor_project.ipynb')); print('Cells:', len(nb['cells']))"
+          test -f README.md && test -d src && test -d data && test -d output && test -d docs
